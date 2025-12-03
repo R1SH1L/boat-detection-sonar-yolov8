@@ -1,0 +1,27 @@
+<?xml version="1.0" ?>
+<annotation>
+  <folder>preprocessed</folder>
+  <filename>frame_00024.jpg</filename>
+  <path>preprocessed\frame_00024.jpg</path>
+  <source>
+    <database>Unknown</database>
+  </source>
+  <size>
+    <width>1920</width>
+    <height>1080</height>
+    <depth>3</depth>
+  </size>
+  <segmented>0</segmented>
+  <object>
+    <name>boat</name>
+    <pose>Unspecified</pose>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <bndbox>
+      <xmin>966</xmin>
+      <ymin>579</ymin>
+      <xmax>1060</xmax>
+      <ymax>731</ymax>
+    </bndbox>
+  </object>
+</annotation>
